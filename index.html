@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>نزية العطار - متجر المكسرات والعطارة وخامات الحلواني</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <!-- الهيدر -->
+    <header>
+        <div class="container header-content">
+            <div class="logo">
+                <h1>نزية العطار</h1>
+                <img src="nazih1.png" alt="شعار نزية العطار">
+            </div>
+            
+            <nav>
+                <ul>
+                    <li><a href="#">الرئيسية</a></li>
+                    <li><a href="#">المكسرات</a></li>
+                    <li><a href="#">العطارة</a></li>
+                    <li><a href="#">خامات الحلواني</a></li>
+                    <li><a href="#">عروض خاصة</a></li>
+                    <li><a href="#">اتصل بنا</a></li>
+                </ul>
+            </nav>
+            
+            <div class="header-actions">
+                <div class="user-icon">
+                    <i class="fas fa-user"></i>
+                </div>
+                <div class="cart-icon" id="cartIcon">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </div>
+            </div>
+        </div>
+    </header>
+    
+    <!-- الهيرو section -->
+    <section class="hero">
+        <div class="container hero-content">
+            <h2>أجود أنواع المكسرات والعطارة وخامات الحلواني</h2>
+            <p>تسوق الآن واحصل على أفضل المنتجات الطبيعية بأعلى جودة وأسعار تنافسية</p>
+            <a href="#products" class="btn">تصفح المنتجات</a>
+        </div>
+    </section>
+    
+    <!-- قسم المنتجات المميزة -->
+    <section class="products" id="products">
+        <div class="container">
+            <h2 class="section-title">منتجاتنا المميزة</h2>
+            
+            <div class="product-grid">
+                <!-- منتج 1 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="loz.jpg" alt="لوز">
+                    </div>
+                    <div class="product-info">
+                        <h3>لوز قلب امريكي </h3>
+                        <p>لوز طازج عالي الجودة </p>
+                        <div class="product-price">470 جنيه/كجم</div>
+                        <button class="add-to-cart">أضف إلى السلة</button>
+                    </div>
+                </div>
+                
+                <!-- منتج 2 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="pestashuo.jpg" alt="فستق">
+                    </div>
+                    <div class="product-info">
+                        <h3>فستق قلب حلبي</h3>
+                        <p>فستق حلبي ممتاز </p>
+                        <div class="product-price">1300 جنيه/كجم</div>
+                        <button class="add-to-cart">أضف إلى السلة</button>
+                    </div>
+                </div>
+                
+                <!-- منتج 3 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="gozhend.jpg" alt="جوز هند مبشور">
+                    </div>
+                    <div class="product-info">
+                        <h3>جوز هند مبشور</h3>
+                        <p>جوز هند عالي الجودة</p>
+                        <div class="product-price">270 جنيه/1 كجم</div>
+                        <button class="add-to-cart">أضف إلى السلة</button>
+                    </div>
+                </div>
+                
+                <!-- منتج 4 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="basmaty.jpg" alt="ارز بسمتي">
+                    </div>
+                    <div class="product-info">
+                        <h3>ارز بسمتي</h3>
+                        <p>أرز بسمتي هندي br11/21ممتاز</p>
+                        <div class="product-price">70 جنيه/كجم</div>
+                        <button class="add-to-cart">أضف إلى السلة</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- قسم الفئات -->
+    <section class="categories">
+        <div class="container">
+            <h2 class="section-title">فئات المنتجات</h2>
+            
+            <div class="category-tabs">
+                <div class="category-tab active" data-target="nuts">المكسرات</div>
+                <div class="category-tab" data-target="herbs">العطارة</div>
+                <div class="category-tab" data-target="pastry">خامات الحلواني</div>
+            </div>
+            
+            <div class="category-content active" id="nuts">
+                <div class="product-grid">
+                    <!-- منتجات المكسرات -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1586201375761-83865001e31c?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="لوز">
+                        </div>
+                        <div class="product-info">
+                            <h3>لوز طازج</h3>
+                            <div class="product-price">120 جنيه/كجم</div>
+                            <button class="add-to-cart">أضف إلى السلة</button>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1535585209827-a15fcdbc4c2d?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="فستق">
+                        </div>
+                        <div class="product-info">
+                            <h3>فستق حلبي</h3>
+                            <div class="product-price">180 جنيه/кجم</div>
+                            <button class="add-to-cart">أضف إلى السلة</button>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1574007557239-acf6863bc375?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="جوز">
+                        </div>
+                        <div class="product-info">
+                            <h3>جوز عالي الجودة</h3>
+                            <div class="product-price">100 جنيه/كجم</div>
+                            <button class="add-to-cart">أضف إلى السلة</button>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1550258987-190a2d41a8ba?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="كاجو">
+                        </div>
+                        <div class="product-info">
+                            <h3>كاجو محمص</h3>
+                            <div class="product-price">160 جنيه/كجم</div>
+                            <button class="add-to-cart">أضف إلى السلة</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="category-content" id="herbs">
+                <div class="product-grid">
+                    <!-- منتجات العطارة -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1592409068805-b9648b4dcaa8?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="بهارات">
+                        </div>
+                        <div class="product-info">
+                            <h3>خلطة بهارات</h3>
+                            <div class="product-price">60 جنيه/100 جرام</div>
+                            <button class="add-to-cart">أضف إلى السلة</button>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1591768575198-88dac53fbd0a?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="زعتر">
+                        </div>
+                        <div class="product-info">
+                            <h3>زعتر بلدي</h3>
+                            <div class="product-price">40 جنيه/100 جرام</div>
+                            <button class="add-to-cart">أضف إلى السلة</button>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1519692933481-e162a57d6721?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="كركم">
+                        </div>
+                        <div class="product-info">
+                            <h3>كركم عضوي</h3>
+                            <div class="product-price">50 جنيه/100 جرام</div>
+                            <button class="add-to-cart">أضف إلى السلة</button>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="قهوة">
+                        </div>
+                        <div class="product-info">
+                            <h3>قهوة عربية</h3>
+                            <div class="product-price">80 جنيه/كجم</div>
+                            <button class="add-to-cart">أضف إلى السلة</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="category-content" id="pastry">
+                <div class="product-grid">
+                    <!-- منتجات خامات الحلواني -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1596040033221-a1e6f5f72610?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="عسل">
+                        </div>
+                        <div class="product-info">
+                            <h3>عسل طبيعي</h3>
+                            <div class="product-price">150 جنيه/كجم</div>
+                            <button class="add-to-cart">أضف إلى السلة</button>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1587049633312-d628ae50a8ae?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="سمسم">
+                        </div>
+                        <div class="product-info">
+                            <h3>سمسم محمص</h3>
+                            <div class="product-price">40 جنيه/كجم</div>
+                            <button class="add-to-cart">أضف إلى السلة</button>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1611859266516-31fe2f913e7f?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="شوكولاتة">
+                        </div>
+                        <div class="product-info">
+                            <h3>شوكولاتة خام</h3>
+                            <div class="product-price">120 جنيه/كجم</div>
+                            <button class="add-to-cart">أضف إلى السلة</button>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1615485734186-92d655a037431?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="فانيليا">
+                        </div>
+                        <div class="product-info">
+                            <h3>فانيليا طبيعية</h3>
+                            <div class="product-price">200 جنيه/100 جرام</div>
+                            <button class="add-to-cart">أضف إلى السلة</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- قسم العروض الخاصة -->
+    <section class="offers">
+        <div class="container">
+            <h2 class="section-title">عروض خاصة</h2>
+            
+            <div class="offer-slider">
+                <div class="offer-slide active" style="background-image: url('https://images.unsplash.com/photo-1506477331477-33d5d8b3dc85?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');">
+                    <div class="offer-content">
+                        <h3>خصم 20% على جميع أنواع المكسرات</h3>
+                        <p>عرض محدود لمدة أسبوع فقط. استفد من هذه الفرصة الآن!</p>
+                        <a href="#" class="btn">اطلب الآن</a>
+                    </div>
+                </div>
+                
+                <div class="offer-slide" style="background-image: url('https://images.unsplash.com/photo-1476124369491-e7addf5db371?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');">
+                    <div class="offer-content">
+                        <h3>شراء 2 كجم عسل واحصل على 500 جرام مجانًا</h3>
+                        <p>عسل طبيعي 100% من أفضل المناحل</p>
+                        <a href="#" class="btn">اطلب الآن</a>
+                    </div>
+                </div>
+                
+                <div class="offer-slide" style="background-image: url('https://images.unsplash.com/photo-1535585209827-a15fcdbc4c2d?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');">
+                    <div class="offer-content">
+                        <h3>عرض خاص على الفستق الحلبي</h3>
+                        <p>احصل على كجم فستق حلبي بسعر 150 جنيه بدلاً من 180 جنيه</p>
+                        <a href="#" class="btn">اطلب الآن</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="slider-dots">
+                <div class="dot active" data-slide="0"></div>
+                <div class="dot" data-slide="1"></div>
+                <div class="dot" data-slide="2"></div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- قسم نموذج الطلب -->
+    <section class="order-form">
+        <div class="container">
+            <h2 class="section-title">طلب منتجات</h2>
+            
+            <div class="form-container">
+                <form id="orderForm">
+                    <div class="form-group">
+                        <label for="name">الاسم بالكامل</label>
+                        <input type="text" id="name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="phone">رقم الهاتف</label>
+                        <input type="tel" id="phone" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="address">العنوان</label>
+                        <textarea id="address" rows="3" required></textarea>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="products">المنتجات المطلوبة</label>
+                        <select id="products" multiple>
+                            <option value="لوز">لوز طازج - 120 جنيه/كجم</option>
+                            <option value="فستق">فستق حلبي - 180 جنيه/كجم</option>
+                            <option value="بهارات">خلطة بهارات - 60 جنيه/100 جرام</option>
+                            <option value="عسل">عسل طبيعي - 150 جنيه/كجم</option>
+                            <option value="جوز">جوز عالي الجودة - 100 جنيه/كجم</option>
+                            <option value="كاجو">كاجو محمص - 160 جنيه/كجم</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="notes">ملاحظات إضافية</label>
+                        <textarea id="notes" rows="3"></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn">إرسال الطلب</button>
+                </form>
+            </div>
+        </div>
+    </section>
+    
+    <!-- شات الدعم -->
+    <div class="chat-container">
+        <div class="chat-button">
+            <i class="fas fa-comments"></i>
+        </div>
+        
+        <div class="chat-box">
+            <div class="chat-header">
+                <h3>شات الدعم</h3>
+                <i class="fas fa-times close-chat"></i>
+            </div>
+            
+            <div class="chat-messages">
+                <div class="message received">
+                    مرحبًا! كيف يمكنني مساعدتك اليوم؟
+                </div>
+            </div>
+            
+            <div class="chat-input">
+                <input type="text" placeholder="اكتب رسالتك هنا...">
+                <button><i class="fas fa-paper-plane"></i></button>
+            </div>
+        </div>
+    </div>
+    
+    <!-- سلة التسوق -->
+    <div class="cart-modal" id="cartModal">
+        <div class="cart-content">
+            <div class="cart-header">
+                <h3>سلة التسوق</h3>
+                <i class="fas fa-times close-cart"></i>
+            </div>
+            
+            <div class="cart-items">
+                <!-- سيتم إضافة العناصر هنا ديناميكيًا -->
+            </div>
+            
+            <div class="cart-total">
+                <span>المجموع:</span>
+                <span>0 جنيه</span>
+            </div>
+            
+            <button class="checkout-btn">إتمام الشراء</button>
+        </div>
+    </div>
+    
+    <!-- الفوتر -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>عن نزية العطار</h3>
+                    <p>متجر نزية العطار يقدم أجود أنواع المكسرات والعطارة وخامات الحلواني منذ عام 1985، نحرص على تقديم أفضل المنتجات الطبيعية بأعلى جودة.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>معلومات التواصل</h3>
+                    <div class="contact-info">
+                        <p><i class="fas fa-map-marker-alt"></i> 123 شارع السوق، القاهرة، مصر</p>
+                        <p><i class="fas fa-phone"></i> 0123456789</p>
+                        <p><i class="fas fa-envelope"></i> info@nazihattar.com</p>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>تابعنا على</h3>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 نزية العطار. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>
